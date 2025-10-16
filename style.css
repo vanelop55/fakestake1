@@ -1,0 +1,25 @@
+/* FakeStake Pro Arcade v3 - styles */
+:root{--bg:#05060a;--accent:#60f0b0;--accent2:#7dd3fc;--muted:#9aa4b2}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#061018,#04050a);color:#e6eef6}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;background:rgba(255,255,255,0.02);border-bottom:1px solid rgba(255,255,255,0.03)}
+.logo{font-weight:900;font-size:20px}
+.logo span{color:var(--accent)}
+.account{display:flex;gap:12px;align-items:center}
+a.btn{padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent2),var(--accent));color:#042019;font-weight:700;text-decoration:none}
+.container{max-width:1100px;margin:22px auto;padding:0 18px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.04);margin-bottom:16px}
+.game-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:12px}
+.game{background:rgba(255,255,255,0.02);padding:14px;border-radius:10px;text-align:center}
+.display{font-size:20px;padding:10px 0;min-height:44px}
+.controls button{padding:10px 12px;border-radius:8px;border:0;background:linear-gradient(90deg,var(--accent2),var(--accent));cursor:pointer}
+.fullscreen-game{max-width:960px;margin:18px auto;padding:12px;background:rgba(0,0,0,0.25);border-radius:12px}
+.overlay-full{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(180deg, rgba(2,6,23,0.9), rgba(2,6,23,0.95));z-index:400;opacity:1;transition:opacity .25s}
+.overlay-full.hidden{display:none;opacity:0;pointer-events:none}
+.educ-panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:22px;border-radius:12px;width:min(980px,94%);text-align:center;border:1px solid rgba(255,255,255,0.04)}
+.educ-alert{background:#3b2b0d;padding:12px;border-radius:8px;color:#fff;margin:12px 0}
+.info-embed{margin-top:18px;display:none}
+.info-embed.visible{display:block}
+.info-embed iframe{width:100%;height:60vh;border:0;border-radius:8px}
+.back{display:inline-block;margin-top:12px;color:var(--muted);text-decoration:none}
+.muted{color:var(--muted)}
